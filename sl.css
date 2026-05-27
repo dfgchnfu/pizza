@@ -1,0 +1,665 @@
+@font-face {
+  font-family: "Muller";
+  src: url("./fonts/MullerLight.woff") format("woff");
+  font-style: normal;
+}
+@font-face {
+  font-family: "Muller";
+  src: url("./fonts/MullerBold.woff") format("woff");
+  font-style: initial;
+}
+@font-face {
+  font-family: "Maller";
+  src: url("./fonts/MallerThin.woff") format("woff");
+  font-style: normal;
+  font-weight: 300;
+}
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Muller", sans-serif;
+}
+* a {
+  list-style-type: none;
+  text-decoration: none;
+}
+* button {
+  border: none;
+}
+* p {
+  color: #FFFFFF;
+}
+
+body {
+  height: 430vh;
+  background-color: #190B00;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+body header {
+  height: 2.8%;
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body header img {
+  width: 13%;
+  height: auto;
+}
+body header .centrr {
+  height: 30%;
+  width: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+body header .centrr .active {
+  background: linear-gradient(to left, #FF6432, #FFA228);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+body header .centrr a {
+  font-size: 1.2rem;
+  color: #A3A3A3;
+}
+body header .rightt {
+  height: 30%;
+  width: 15%;
+  display: flex;
+  justify-content: space-between;
+}
+body header .rightt .lev {
+  height: 100%;
+  color: #FFFFFF;
+  width: 75%;
+  border-radius: 2rem;
+  font-size: 1.1rem;
+  background: linear-gradient(to left, #FF6432, #FFA228);
+}
+body header .rightt .rig {
+  height: 100%;
+  width: 15%;
+  border-radius: 3rem;
+  background: linear-gradient(to left, #FF6432, #FFA228);
+}
+body header .rightt .rig img {
+  width: 70%;
+  height: auto;
+}
+body main {
+  height: 90%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+body main .sect1 {
+  height: 19%;
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+}
+body main .sect1 .left {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+body main .sect1 .left .glav {
+  height: 20%;
+}
+body main .sect1 .left .glav .top {
+  font-size: 5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body main .sect1 .left .glav .top img {
+  width: auto;
+  height: 30%;
+}
+body main .sect1 .left .glav .bot {
+  font-size: 5rem;
+  display: flex;
+  justify-content: space-between;
+}
+body main .sect1 .left .glav .bot img {
+  height: 10%;
+  width: auto;
+}
+body main .sect1 .left .str {
+  height: 50%;
+  font-size: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+body main .sect1 .left .str p {
+  color: #A3A3A3;
+}
+body main .sect1 .left .str p span {
+  color: #FFFFFF;
+}
+body main .sect1 .left .str img {
+  height: auto;
+  width: 50%;
+}
+body main .sect1 .left .knop {
+  height: 15%;
+}
+body main .sect1 .left .knop .to {
+  width: 45%;
+  height: 50%;
+  border-radius: 2rem;
+  color: #FFFFFF;
+  font-size: 1.2rem;
+  background: linear-gradient(to left, #FF6432, #FFA228);
+}
+body main .sect1 .left .knop .pm {
+  width: 45%;
+  height: 50%;
+  background-color: initial;
+  border-radius: 2rem;
+  border: solid 3px;
+  font-size: 1.2rem;
+  -o-border-image: linear-gradient(to left, #FF6432, #FFA228) 1;
+     border-image: linear-gradient(to left, #FF6432, #FFA228) 1;
+}
+body main .sect1 .right {
+  width: 45%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+body main .sect1 .right .l {
+  position: absolute;
+}
+body main .sect1 .right .c {
+  height: 96%;
+  width: auto;
+}
+body main .sect1 .right .p {
+  position: absolute;
+}
+body main .sect2 {
+  height: 47%;
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+body main .sect2 h1 {
+  text-align: center;
+  font-size: 4rem;
+  font-weight: 500;
+  color: #FFFFFF;
+}
+body main .sect2 .sort {
+  height: 3.5%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+body main .sect2 .sort .activ {
+  background: linear-gradient(to left, #FF6432, #FFA228);
+}
+body main .sect2 .sort button {
+  height: 95%;
+  color: #FFFFFF;
+  background-color: #210A01;
+  font-size: 1.2rem;
+  width: 16%;
+  border-radius: 2rem;
+}
+body main .sect2 .pizza {
+  height: 35%;
+  display: flex;
+  justify-content: space-between;
+}
+body main .sect2 .pizza .block {
+  width: 24%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  border-radius: 2rem;
+  background-color: #210A01;
+}
+body main .sect2 .pizza .block h2 {
+  color: #FFFFFF;
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+body main .sect2 .pizza .block p {
+  font-size: 1.2rem;
+  width: 90%;
+}
+body main .sect2 .pizza .block .razm {
+  height: 9%;
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+}
+body main .sect2 .pizza .block .razm button {
+  height: 100%;
+  width: 18%;
+  font-size: 1rem;
+  border-radius: 50%;
+  background-color: initial;
+  aspect-ratio: 1/1;
+}
+body main .sect2 .pizza .block .razm .on {
+  height: 100%;
+  border: #A3A3A3 solid 2px;
+  color: #A3A3A3;
+}
+body main .sect2 .pizza .block .razm .tw {
+  height: 100%;
+  color: #FFFFFF;
+  background: linear-gradient(to left, #FF6432, #FFA228);
+}
+body main .sect2 .pizza .block .ingr {
+  height: 9%;
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: initial;
+  border: solid 3px;
+  -o-border-image: linear-gradient(to left, #FF6432, #FFA228) 1;
+     border-image: linear-gradient(to left, #FF6432, #FFA228) 1;
+}
+body main .sect2 .pizza .block .ingr p {
+  background: linear-gradient(to left, #FF6432, #FFA228);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+body main .sect2 .pizza .block .aria {
+  width: 80%;
+  height: 9%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body main .sect2 .pizza .block .aria p {
+  color: #FFFFFF;
+  font-size: 1.8rem;
+}
+body main .sect2 .pizza .block .aria .kol {
+  height: 80%;
+  width: 55%;
+  display: flex;
+  align-items: center;
+}
+body main .sect2 .pizza .block .aria .kol .tre {
+  height: 80%;
+  width: 31%;
+  font-size: 1.1rem;
+  color: #A3A3A3;
+  border: #A3A3A3 solid 2px;
+  background-color: initial;
+  border-radius: 3rem;
+}
+body main .sect2 .pizza .block .aria .kol p {
+  width: 30%;
+  text-align: center;
+}
+body main .sect2 .pizza .block .aria .kol .ert {
+  height: 80%;
+  width: 31%;
+  color: #FFFFFF;
+  font-size: 1.1rem;
+  border-radius: 3rem;
+  background: linear-gradient(to left, #FF6432, #FFA228);
+}
+body main .sect2 .pizza .block .order {
+  height: 9%;
+  width: 80%;
+  font-size: 1.1rem;
+  color: #FFFFFF;
+  border-radius: 2rem;
+  background: linear-gradient(to left, #FF6432, #FFA228);
+}
+body main .sect2 .jio {
+  width: 100%;
+  height: auto;
+}
+body main .sect3 {
+  height: 15%;
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+body main .sect3 .aa {
+  height: 33%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+body main .sect3 .aa .bl1 {
+  width: 30%;
+  background-image: url(Rectangle\ 10.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  border-radius: 2rem;
+  align-items: center;
+}
+body main .sect3 .aa .bl1 div {
+  height: 60%;
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-around;
+}
+body main .sect3 .aa .bl1 div p {
+  width: 85%;
+  font-size: 1.4rem;
+}
+body main .sect3 .aa .bl1 div button {
+  height: 22%;
+  border-radius: 2rem;
+  font-size: 1rem;
+  width: 85%;
+  color: #FFFFFF;
+  background: linear-gradient(to left, #FF6432, #FFA228);
+}
+body main .sect3 .aa .bl2 {
+  width: 30%;
+  border-radius: 2rem;
+  background-image: url(Rectangle\ 11.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+}
+body main .sect3 .aa .bl2 div {
+  height: 60%;
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-around;
+}
+body main .sect3 .aa .bl2 div p {
+  width: 85%;
+  font-size: 1.4rem;
+}
+body main .sect3 .aa .bl2 div button {
+  height: 22%;
+  border-radius: 2rem;
+  font-size: 1rem;
+  width: 85%;
+  color: #FFFFFF;
+  background: linear-gradient(to left, #FF6432, #FFA228);
+}
+body main .sect3 .aa .bl3 {
+  width: 33%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+body main .sect3 .aa .bl3 h2 {
+  color: #FFFFFF;
+  font-size: 4rem;
+  font-weight: 500;
+  text-align: right;
+}
+body main .sect3 .aa .bl3 p {
+  line-height: 1.4rem;
+  width: 90%;
+  font-size: 1.1rem;
+  text-align: right;
+  color: #A3A3A3;
+}
+body main .sect3 .bb {
+  height: 33%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+body main .sect3 .bb .ala {
+  width: 48%;
+  background-image: url(alex.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 2rem;
+  display: flex;
+  align-items: center;
+}
+body main .sect3 .bb .ala div {
+  height: 60%;
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-around;
+}
+body main .sect3 .bb .ala div p {
+  width: 85%;
+  font-size: 1.4rem;
+}
+body main .sect3 .bb .ala div button {
+  height: 22%;
+  border-radius: 2rem;
+  font-size: 1rem;
+  width: 85%;
+  color: #FFFFFF;
+  background: linear-gradient(to left, #FF6432, #FFA228);
+}
+body main .sect3 .bb .alb {
+  width: 48%;
+  background-image: url(Rectangle\ 9.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 2rem;
+  display: flex;
+  align-items: center;
+}
+body main .sect3 .bb .alb div {
+  height: 60%;
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-around;
+}
+body main .sect3 .bb .alb div p {
+  width: 85%;
+  font-size: 1.4rem;
+}
+body main .sect3 .bb .alb div button {
+  height: 22%;
+  border-radius: 2rem;
+  font-size: 1rem;
+  width: 85%;
+  color: #FFFFFF;
+  background: linear-gradient(to left, #FF6432, #FFA228);
+}
+body main .sect3 .cc {
+  height: 33%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+body main .sect3 .cc .aic {
+  width: 32%;
+  background-image: url(Rectangle\ 20.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 2rem;
+  display: flex;
+  align-items: center;
+}
+body main .sect3 .cc .aic div {
+  height: 60%;
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-around;
+}
+body main .sect3 .cc .aic div p {
+  width: 85%;
+  font-size: 1.4rem;
+}
+body main .sect3 .cc .aic div button {
+  height: 22%;
+  border-radius: 2rem;
+  font-size: 1rem;
+  width: 85%;
+  color: #FFFFFF;
+  background: linear-gradient(to left, #FF6432, #FFA228);
+}
+body main .sect3 .cc .aia {
+  width: 32%;
+  background-image: url(Rectangle\ 21.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 2rem;
+  display: flex;
+  align-items: center;
+}
+body main .sect3 .cc .aia div {
+  height: 60%;
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-around;
+}
+body main .sect3 .cc .aia div p {
+  width: 85%;
+  font-size: 1.4rem;
+}
+body main .sect3 .cc .aia div button {
+  height: 22%;
+  border-radius: 2rem;
+  font-size: 1rem;
+  width: 85%;
+  color: #FFFFFF;
+  background: linear-gradient(to left, #FF6432, #FFA228);
+}
+body main .sect3 .cc .aib {
+  width: 32%;
+  background-image: url(Rectangle\ 22.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 2rem;
+  display: flex;
+  align-items: center;
+}
+body main .sect3 .cc .aib div {
+  height: 60%;
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-around;
+}
+body main .sect3 .cc .aib div p {
+  width: 85%;
+  font-size: 1.4rem;
+}
+body main .sect3 .cc .aib div button {
+  height: 22%;
+  border-radius: 2rem;
+  font-size: 1rem;
+  width: 85%;
+  color: #FFFFFF;
+  background: linear-gradient(to left, #FF6432, #FFA228);
+}
+body main .sect4 {
+  height: 15%;
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+}
+body main .sect4 .levo {
+  width: 40%;
+}
+body main .sect4 .levo h2 {
+  font-size: 4rem;
+  color: #FFFFFF;
+  font-weight: 500;
+}
+body main .sect4 .levo p {
+  width: 85%;
+  line-height: 1.5rem;
+  font-size: 1.2rem;
+  color: #A3A3A3;
+}
+body main .sect4 .levo img {
+  width: 83%;
+  height: auto;
+}
+body main .sect4 .pravo {
+  width: 45%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+body main .sect4 .pravo .ler {
+  position: absolute;
+}
+body main .sect4 .pravo .cer {
+  width: 85%;
+  height: auto;
+}
+body main .sect4 .pravo .prr {
+  position: absolute;
+}
+body footer {
+  height: 4%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+body footer .nav {
+  width: 80%;
+  display: flex;
+  font-family: "Maller";
+}
+body footer .nav img {
+  width: auto;
+  height: 30%;
+}
+body footer .nav .ad {
+  width: 70%;
+  display: flex;
+  justify-content: space-evenly;
+}
+body footer .nav .ad .white {
+  color: #FFFFFF;
+  font-size: 1.1rem;
+}
+body footer .nav .ad a {
+  color: #515151;
+  font-size: 1rem;
+}
+body footer .nav .ad div {
+  display: flex;
+  flex-direction: column;
+}
+body footer .podv {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+}
+body footer .podv p {
+  background: linear-gradient(to left, #FF6432, #FFA228);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-size: 1.2rem;
+}/*# sourceMappingURL=sl.css.map */
